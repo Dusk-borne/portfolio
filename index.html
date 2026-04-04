@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Joan-Baez Medja — Génie Logiciel & IA | Portfolio</title>
+  <meta name="description" content="Portfolio de Joan-Baez Medja, étudiant en Génie Logiciel à l'institut Africain d'Informatique Yaoundé. 
+  Développeur passionné par l'Intelligence Artificielle et le Machine Learning. Disponible pour des missions freelance." />
+  <meta name="author" content="Joan-Baez Medja" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Joan-Baez Medja — Développeur & IA" />
+  <meta property="og:description" content="Étudiant en Génie Logiciel, je construis des applications web solides et j'explore l'IA. Basé à Yaoundé, Cameroun." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header role="banner">
+    <nav class="navbar" aria-label="Navigation principale">
+      <a href="#hero" class="navbar__logo" aria-label="Retour en haut">JB</a>
+
+      <button class="navbar__toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="navbar__links" id="nav-menu" role="list">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========== HERO ========== -->
+    <section id="hero" class="hero" aria-label="Présentation principale">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Salut, je suis</p>
+        <h1 class="hero__name">Joan-Baez<br />Medja</h1>
+        <p class="hero__title">Étudiant Génie Logiciel <span aria-hidden="true">→</span> Passionné IA &amp; ML</p>
+        <p class="hero__desc">
+          Je construis des applications web solides et j'explore l'intelligence artificielle.
+          Basé à Yaoundé, Cameroun — disponible pour des missions freelance.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn--ghost">Me contacter</a>
+        </div>
+      </div>
+      <!-- Avatar / Photo de profil -->
+      <div class="hero__photo">
+        <div class="hero__photo-wrapper">
+          <img src="images/photo3.jpeg" alt="Joan-Baez Medja" />
+        </div>
+      </div>
+      <!-- Chiffres clé -->
+      <div class="hero__stats" aria-label="Chiffres clés">
+        <div class="stat">
+          <span class="stat__value">4</span>
+          <span class="stat__label">Langages maîtrisés</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">2</span>
+          <span class="stat__label">Projets réalisés</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">5</span>
+          <span class="stat__label">Pays visés pour le Master</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== À PROPOS ========== -->
+    <section id="about" class="about" aria-labelledby="about-titre">
+      <div class="section__container">
+
+        <header class="section__header">
+          <h2 id="about-titre" class="section__title">À propos</h2>
+        </header>
+
+        <div class="about__grid">
+
+          <article class="about__bio">
+            <h3 class="about__subtitle">Qui suis-je ?</h3>
+            <p>
+              Je m'appelle <strong>Joan-Baez Medja</strong>, étudiant en Licence Professionnelle 
+              d'Informatique option Génie Logiciel à l'Institut Africain d'Informatique (IAI), Cameroun. 
+              Passionné par la construction de logiciels fiables, je me spécialise progressivement dans 
+              l'<strong>Intelligence Artificielle et le Machine Learning</strong>.
+            </p>
+            <p>
+              Ma curiosité m'a amené à implémenter un réseau de neurones <em>from scratch</em> en 
+              Python — sans bibliothèque, juste les mathématiques et le code — pour comprendre ce qui 
+              se passe vraiment à l'intérieur d'un modèle. C'est cette approche de fond que j'apporte 
+              à chaque projet.
+            </p>
+            <p>
+              Je recherche actuellement un <strong>Master en IA / ML</strong> au Canada, en France, 
+              en Belgique, en Angleterre ou au Japon, avec l'ambition de contribuer à des systèmes 
+              intelligents qui résolvent de vrais problèmes.
+            </p>
+            <a href="cv.pdf" class="btn btn--outline" download aria-label="Télécharger mon CV en PDF">
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Télécharger mon CV
+            </a>
+          </article>
+
+          <div class="about__right">
+
+            <section aria-labelledby="parcours-titre">
+              <h3 id="parcours-titre" class="about__subtitle">Parcours académique</h3>
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Année</th>
+                    <th scope="col">Diplôme</th>
+                    <th scope="col">Établissement</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>En cours</td>
+                    <td>Licence Pro. Informatique — Génie Logiciel</td>
+                    <td>Institut Africain d'Informatique, Yaoundé</td>
+                  </tr>
+                  <tr>
+                    <td>2023–2024</td>
+                    <td>Première année — Mathématiques</td>
+                    <td>Université de Yaoundé I</td>
+                  </tr>
+                  <tr>
+                    <td>2023</td>
+                    <td>Baccalauréat série C — Mathématiques, Physique-Chimie</td>
+                    <td>Collège Bilingue Paul Messi, Yaoundé</td>
+                  </tr>
+                  <tr>
+                    <td>2021</td>
+                    <td>Probatoire série C</td>
+                    <td>Collège Bilingue Paul Messi, Yaoundé</td>
+                  </tr>
+                  <tr>
+                    <td>2019</td>
+                    <td>BEPC</td>
+                    <td>Collège Bilingue Paul Messi, Yaoundé</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section aria-labelledby="timeline-titre">
+              <h3 id="timeline-titre" class="about__subtitle">Timeline</h3>
+              <ol class="timeline" reversed>
+                <li class="timeline__item">
+                  <time datetime="2026" class="timeline__date">2026</time>
+                  <p class="timeline__text">Développement site web pour une association <em>(en cours)</em> · Recherche de Master IA/ML à l'international</p>
+                </li>
+                <li class="timeline__item">
+                  <time datetime="2025" class="timeline__date">2025</time>
+                  <p class="timeline__text">Réseau de neurones 3 couches — classification chats/chiens</p>
+                </li>
+                <li class="timeline__item">
+                  <time datetime="2025" class="timeline__date">2025</time>
+                  <p class="timeline__text">Implémentation d'un neurone artificiel en Python</p>
+                </li>
+                <li class="timeline__item">
+                  <time datetime="2024" class="timeline__date">2024</time>
+                  <p class="timeline__text">Début Licence Professionnelle Génie Logiciel</p>
+                </li>
+                <li class="timeline__item">
+                  <time datetime="2023" class="timeline__date">2023</time>
+                  <p class="timeline__text">Baccalauréat scientifique série C obtenu</p>
+                </li>
+              </ol>
+            </section>
+
+          </div>
+        </div>
+
+        <!-- Ce qui me motive -->
+        <blockquote class="motivation" aria-label="Ce qui me motive">
+          <p>
+            L’intelligence artificielle m’a particulièrement captivé depuis ma découverte de l’IA générative. 
+            En cherchant à comprendre ses fondements, j’ai réalisé que 
+            les réseaux de neurones reposent essentiellement sur des principes mathématiques et algorithmiques. 
+            Pour valider cette compréhension, j’ai implémenté moi-même un neurone artificiel à partir de zéro, puis étendu 
+            ce travail à un réseau complet que j’ai entraîné sur une tâche de classification d’images (chats vs chiens). 
+            Observer le modèle améliorer ses performances au fil de l’entraînement a été un déclic : 
+            cette expérience a confirmé ma volonté de poursuivre une carrière dans ce domaine.
+          </p>
+        </blockquote>
+
+      </div>
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section id="skills" class="skills" aria-labelledby="skills-titre">
+      <div class="section__container">
+
+        <header class="section__header">
+          <h2 id="skills-titre" class="section__title">Compétences</h2>
+        </header>
+
+        <div class="skills__grid">
+
+          <article class="skills__card" aria-labelledby="skills-tech">
+            <h3 id="skills-tech" class="skills__card-title">
+              <i class="fa-solid fa-code" aria-hidden="true"></i> Langages & Technologies
+            </h3>
+            <ul class="skills__list" role="list">
+              <li class="skills__item">
+                <span class="skills__name">HTML / CSS</span>
+                <span class="skills__level skills__level--mid" aria-label="Niveau intermédiaire">Intermédiaire</span>
+                <span class="skills__usage">Sites web, interfaces</span>
+              </li>
+              <li class="skills__item">
+                <span class="skills__name">PHP</span>
+                <span class="skills__level skills__level--mid" aria-label="Niveau intermédiaire">Intermédiaire</span>
+                <span class="skills__usage">Applications web back-end</span>
+              </li>
+              <li class="skills__item">
+                <span class="skills__name">Python</span>
+                <span class="skills__level skills__level--mid" aria-label="Niveau intermédiaire">Intermédiaire</span>
+                <span class="skills__usage">Scripts, Data Science, IA</span>
+              </li>
+              <li class="skills__item">
+                <span class="skills__name">Java</span>
+                <span class="skills__level skills__level--mid" aria-label="Niveau intermédiaire">Intermédiaire</span>
+                <span class="skills__usage">Applications de bureau</span>
+              </li>
+              <li class="skills__item">
+                <span class="skills__name">MySQL</span>
+                <span class="skills__level skills__level--mid" aria-label="Niveau intermédiaire">Intermédiaire</span>
+                <span class="skills__usage">Bases de données</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="skills__card" aria-labelledby="skills-domains">
+            <h3 id="skills-domains" class="skills__card-title">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Domaines
+            </h3>
+            <ul class="skills__domains" role="list">
+              <li><i class="fa-solid fa-globe" aria-hidden="true"></i> Développement web (Stack LAMP)</li>
+              <li><i class="fa-solid fa-desktop" aria-hidden="true"></i> Logiciels de bureau (Java / Python)</li>
+              <li><i class="fa-solid fa-brain" aria-hidden="true"></i> Machine Learning & Deep Learning <em>(en progression)</em></li>
+            </ul>
+          </article>
+
+          <article class="skills__card" aria-labelledby="skills-lang">
+            <h3 id="skills-lang" class="skills__card-title">
+              <i class="fa-solid fa-language" aria-hidden="true"></i> Langues
+            </h3>
+            <ul class="skills__domains" role="list">
+              <li><span aria-label="drapeau France">🇫🇷</span> Français — Natif</li>
+              <li><span aria-label="drapeau Royaume-Uni">🇬🇧</span> Anglais — Intermédiaire</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJETS ========== -->
+   <section id="projects" class="projects" aria-labelledby="projects-titre">
+      <div class="section__container">
+
+        <header class="section__header">
+          <h2 id="projects-titre" class="section__title">Projets</h2>
+        </header>
+
+        <ul class="projects__grid" role="list">
+
+          <li>
+            <article class="project-card" aria-labelledby="proj1-titre">
+
+              <div class="project-card__preview project-card__preview--ai" aria-hidden="true">
+                <div class="project-card__preview-icon">
+                  <i class="fa-solid fa-brain"></i>
+                </div>
+              </div>
+
+              <div class="project-card__body">
+                <div class="project-card__badge">IA / ML</div>
+                <h3 id="proj1-titre" class="project-card__title">Réseau de neurones from scratch</h3>
+                <p class="project-card__subtitle">Classification d'images Chats vs Chiens</p>
+                <p class="project-card__desc">
+                  Implémentation complète d'un réseau de neurones à 3 couches en Python pur,
+                  sans frameworks comme TensorFlow ou PyTorch. Chaque composant — propagation avant,
+                  rétropropagation, mise à jour des poids — a été écrit manuellement.
+                  Une compréhension profonde du Deep Learning, pas juste l'utilisation d'une API.
+                </p>
+                <ul class="project-card__tags" role="list" aria-label="Technologies utilisées">
+                  <li>Python</li>
+                  <li>NumPy</li>
+                  <li>Algèbre linéaire</li>
+                  <li>Calcul différentiel</li>
+                </ul>
+                <footer class="project-card__footer">
+                  <a href="https://github.com/Dusk-borne" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--small">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                  </a>
+                </footer>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="project-card" aria-labelledby="proj2-titre">
+
+              <div class="project-card__preview project-card__preview--web" aria-hidden="true">
+                <div class="project-card__preview-icon">
+                  <i class="fa-solid fa-globe"></i>
+                </div>
+              </div>
+
+              <div class="project-card__body">
+                <div class="project-card__badge project-card__badge--wip">En cours</div>
+                <h3 id="proj2-titre" class="project-card__title">Site web pour association</h3>
+                <p class="project-card__subtitle">Plateforme web complète</p>
+                <p class="project-card__desc">
+                  Développement d'un site web complet pour une association locale.
+                  Le projet couvre la conception, le développement front-end et back-end,
+                  et le déploiement sur serveur.
+                </p>
+                <ul class="project-card__tags" role="list" aria-label="Technologies utilisées">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>PHP</li>
+                  <li>MySQL</li>
+                  <li>Stack LAMP</li>
+                </ul>
+                <footer class="project-card__footer">
+                  <span class="project-card__wip">
+                    <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Livraison prévue prochainement
+                  </span>
+                </footer>
+              </div>
+            </article>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section id="services" class="services" aria-labelledby="services-titre">
+      <div class="section__container">
+
+        <header class="section__header">
+          <h2 id="services-titre" class="section__title">Services</h2>
+          <p class="section__desc">Ce que je peux réaliser pour vous</p>
+        </header>
+
+        <ul class="services__grid" role="list">
+
+          <li>
+            <article class="service-card" aria-labelledby="svc1">
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <h3 id="svc1" class="service-card__title">Développement de sites web</h3>
+              <p>Création de sites web complets avec la stack LAMP. Du site vitrine à l'application web avec espace membre, formulaires et base de données.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="service-card" aria-labelledby="svc2">
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-desktop"></i>
+              </div>
+              <h3 id="svc2" class="service-card__title">Logiciels de bureau Windows</h3>
+              <p>Développement d'applications de bureau en Java ou Python. Interfaces graphiques, gestion de données, automatisation de tâches.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="service-card" aria-labelledby="svc3">
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <h3 id="svc3" class="service-card__title">Scripts Python & Automatisation</h3>
+              <p>Automatisation de tâches répétitives, traitement de fichiers, manipulation et analyse de données avec Python.</p>
+            </article>
+          </li>
+
+        </ul>
+
+        <!-- Processus -->
+        <section class="process" aria-labelledby="process-titre">
+          <h3 id="process-titre" class="process__title">Mon processus de travail</h3>
+          <ol class="process__steps" role="list">
+            <li class="process__step">
+              <span class="process__num" aria-hidden="true">01</span>
+              <div>
+                <strong>Échange</strong>
+                <p>On discute de votre besoin et de vos objectifs.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__num" aria-hidden="true">02</span>
+              <div>
+                <strong>Proposition</strong>
+                <p>Je vous soumets une approche technique et un délai.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__num" aria-hidden="true">03</span>
+              <div>
+                <strong>Développement</strong>
+                <p>Je code et vous tiens informé de l'avancement.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__num" aria-hidden="true">04</span>
+              <div>
+                <strong>Livraison</strong>
+                <p>Je livre le projet.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="contact" aria-labelledby="contact-titre">
+      <div class="section__container">
+
+        <header class="section__header">
+          <h2 id="contact-titre" class="section__title">Contact</h2>
+          <p class="section__desc">
+            Disponible pour des missions freelance · En recherche d'un Master IA/ML à l'international
+          </p>
+        </header>
+
+        <div class="contact__grid">
+
+          <form class="contact__form" action="send.php" method="post" novalidate aria-label="Formulaire de contact">
+            <!-- Honeypot anti-spam : pour les bots -->
+            <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="form__group">
+              <label for="contact-nom" class="form__label">Nom complet <span aria-hidden="true">*</span></label>
+              <input type="text" id="contact-nom" name="nom" class="form__input" placeholder="Votre nom" required autocomplete="name" />
+            </div>
+            <div class="form__group">
+              <label for="contact-email" class="form__label">Adresse email <span aria-hidden="true">*</span></label>
+              <input type="email" id="contact-email" name="email" class="form__input" placeholder="votre@email.com" required autocomplete="email" />
+            </div>
+            <div class="form__group">
+              <label for="contact-sujet" class="form__label">Sujet</label>
+              <input type="text" id="contact-sujet" name="sujet" class="form__input" placeholder="Mission freelance, candidature, autre..." />
+            </div>
+            <div class="form__group">
+              <label for="contact-message" class="form__label">Message <span aria-hidden="true">*</span></label>
+              <textarea id="contact-message" name="message" class="form__textarea" rows="5" placeholder="Décrivez votre projet ou votre demande..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Envoyer le message
+            </button>
+          </form>
+
+          <aside class="contact__info" aria-label="Informations de contact">
+            <h3 class="contact__info-title">Me retrouver</h3>
+            <ul class="contact__links" role="list">
+              
+              <li>
+                <a href="https://github.com/Dusk-borne" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub (ouvre un nouvel onglet)">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/joan-baez-medja-2ab7203ab" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn (ouvre un nouvel onglet)">
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                  LinkedIn
+                </a>
+              </li>
+            </ul>
+            <p class="contact__location">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              Yaoundé, Cameroun — disponible à distance 
+            </p>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <p class="footer__copy">&copy; 2026 Joan-Baez Medja. Tous droits réservés.</p>
+      <nav aria-label="Liens réseaux sociaux">
+        <ul class="footer__social" role="list">
+          <li>
+            <a href="https://github.com/Dusk-borne" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/joan-baez-medja-2ab7203ab" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <a href="#hero" class="footer__back-top" aria-label="Retour en haut de page">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
