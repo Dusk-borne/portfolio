@@ -269,12 +269,26 @@ header[role="banner"] {
   min-height: 100vh;
   display: grid;
   grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr auto;
   align-items: center;
-  gap: 3rem;
+  gap: 3rem 3rem;
   padding: 0 1.5rem;
   padding-top: 80px;
   max-width: var(--container);
   margin: 0 auto;
+}
+
+.hero__content {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.hero__photo {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .hero__eyebrow {
@@ -323,11 +337,14 @@ header[role="banner"] {
 
 /* Chiffres clés */
 .hero__stats {
+  grid-column: 1 / -1;
+  grid-row: 2;
   display: flex;
   gap: 2.5rem;
   flex-wrap: wrap;
   border-top: 1px solid var(--black-border);
   padding-top: 2.5rem;
+  margin-bottom: 2.5rem;
 }
 
 .stat {
@@ -405,11 +422,19 @@ header[role="banner"] {
 }
 
 /* Tableau académique */
+.table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 2.5rem;
+  border-radius: var(--radius);
+}
+
 .table {
   width: 100%;
+  min-width: 520px;
   border-collapse: collapse;
   font-size: 0.82rem;
-  margin-bottom: 2.5rem;
+  margin-bottom: 0;
 }
 
 .table thead {
@@ -1048,9 +1073,13 @@ header[role="banner"] {
 }
 
 /* ── RESPONSIVE ──────────────────────────────────────────────── */
+
+/* ── TABLETTE (≤ 900px) ──────────────────────────────────────── */
 @media (max-width: 900px) {
 
-  .navbar__links{
+  /* Navbar */
+  .navbar__links,
+  .navbar__cta {
     display: none;
   }
 
@@ -1058,7 +1087,6 @@ header[role="banner"] {
     display: flex;
   }
 
-  /* Menu mobile ouvert */
   .navbar--open .navbar__links {
     display: flex;
     flex-direction: column;
@@ -1069,25 +1097,50 @@ header[role="banner"] {
     border-bottom: 1px solid var(--black-border);
     padding: 1.5rem;
     gap: 0.5rem;
+    z-index: 99;
   }
 
+  .navbar--open .navbar__cta {
+    display: flex;
+    margin-left: 0;
+    margin-top: 0.5rem;
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Hero : photo à droite, texte à gauche, stats en bas */
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem 2rem;
+  }
+
+  .hero__photo-wrapper {
+    width: 240px;
+    height: 290px;
+  }
+
+  /* À propos */
   .about__grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
 
+  /* Compétences */
   .skills__grid {
     grid-template-columns: 1fr;
   }
 
+  /* Projets */
   .projects__grid {
     grid-template-columns: 1fr;
   }
 
+  /* Services */
   .services__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 
+  /* Processus */
   .process__steps {
     grid-template-columns: 1fr 1fr;
   }
@@ -1099,30 +1152,123 @@ header[role="banner"] {
     padding-bottom: 1rem;
   }
 
+  /* Contact */
   .contact__grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
 }
 
+/* ── MOBILE (≤ 600px) ────────────────────────────────────────── */
 @media (max-width: 600px) {
+
   :root {
     --section-py: 4rem;
   }
 
+  /* Hero : tout en colonne, photo en haut */
+  .hero {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    text-align: center;
+    gap: 2rem;
+    padding-top: 90px;
+  }
+
+  .hero__content {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .hero__photo {
+    grid-column: 1;
+    grid-row: 1;
+    justify-content: center;
+  }
+
+  .hero__photo-wrapper {
+    width: 160px;
+    height: 190px;
+  }
+
   .hero__stats {
+    grid-column: 1;
+    grid-row: 3;
+    justify-content: center;
     gap: 1.5rem;
   }
 
+  .hero__desc {
+    max-width: 100%;
+  }
+
+  .hero__actions {
+    justify-content: center;
+  }
+
+  .hero__name {
+    font-size: clamp(2.2rem, 10vw, 3.5rem);
+  }
+
+  /* Skills items : empiler sur très petit écran */
+  .skills__item {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 0.4rem;
+  }
+
+  .skills__usage {
+    grid-column: 1 / -1;
+    font-size: 0.75rem;
+  }
+
+  /* Services */
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Processus */
   .process__steps {
     grid-template-columns: 1fr;
   }
 
+  /* Footer */
   .footer__inner {
     flex-direction: column;
     text-align: center;
   }
+
+  /* Boutons hero côte à côte sur petit écran */
+  .hero__actions .btn {
+    flex: 1;
+    justify-content: center;
+    min-width: 120px;
+  }
 }
+
+/* ── TRÈS PETIT (≤ 380px) ────────────────────────────────────── */
+@media (max-width: 380px) {
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .stat__value {
+    font-size: 1.8rem;
+  }
+
+  .btn {
+    font-size: 0.8rem;
+    padding: 0.6rem 1.1rem;
+  }
+}
+
+
 
 /* ── SCROLLBAR PERSONNALISÉE ─────────────────────────────────── */
 ::-webkit-scrollbar {

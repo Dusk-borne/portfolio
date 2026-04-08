@@ -1,8 +1,3 @@
-/* ============================================================
-   MARTIN-JUNIOR MAMADOU — PORTFOLIO
-   script.js : Navbar · Burger menu · Scroll actif · Animations
-   ============================================================ */
-
 /* ── ÉLÉMENTS DU DOM ─────────────────────────────────────────── */
 const header     = document.querySelector('header[role="banner"]');
 const navbar     = document.querySelector('.navbar');
@@ -143,7 +138,6 @@ if (form) {
     const email   = form.querySelector('#contact-email').value.trim();
     const message = form.querySelector('#contact-message').value.trim();
 
-    //  Validation côté client
     if (!nom || !email || !message) {
       showNotif('Merci de remplir tous les champs obligatoires.', 'error');
       return;
@@ -154,33 +148,28 @@ if (form) {
       return;
     }
 
-    //  État de chargement
-    btn.disabled   = true;
-    btn.innerHTML  = '<i class="fa-solid fa-circle-notch fa-spin" aria-hidden="true"></i> Envoi en cours...';
+    btn.disabled  = true;
+    btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin" aria-hidden="true"></i> Envoi en cours...';
 
-    //  Envoi AJAX vers send.php
     try {
       const formData = new FormData(form);
 
-      const response = await fetch('send.php', {
+      const response = await fetch(form.action, {
         method: 'POST',
-        body:   formData,
+        body: formData,
+        headers: { 'Accept': 'application/json' }
       });
 
-      const data = await response.json();
-
-      if (data.success) {
-        showNotif(data.message, 'success');
+      if (response.ok) {
+        showNotif('Merci ' + nom + ' ! Votre message a bien été envoyé.', 'success');
         form.reset();
       } else {
-        showNotif(data.message, 'error');
+        showNotif('Une erreur est survenue. Réessayez.', 'error');
       }
 
     } catch (err) {
-      // Erreur réseau ou serveur inaccessible
-      showNotif('Impossible de joindre le serveur. Contactez-moi directement par email.', 'error');
+      showNotif('Impossible de joindre le serveur.', 'error');
     } finally {
-      // Toujours réactiver le bouton
       btn.disabled  = false;
       btn.innerHTML = '<i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Envoyer le message';
     }

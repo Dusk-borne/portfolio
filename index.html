@@ -127,42 +127,44 @@
 
             <section aria-labelledby="parcours-titre">
               <h3 id="parcours-titre" class="about__subtitle">Parcours académique</h3>
-              <table class="table">
-                <thead>
-                  <tr>
-                    <th scope="col">Année</th>
-                    <th scope="col">Diplôme</th>
-                    <th scope="col">Établissement</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>En cours</td>
-                    <td>Licence Pro. Informatique — Génie Logiciel</td>
-                    <td>Institut Africain d'Informatique, Yaoundé</td>
-                  </tr>
-                  <tr>
-                    <td>2023–2024</td>
-                    <td>Première année — Mathématiques</td>
-                    <td>Université de Yaoundé I</td>
-                  </tr>
-                  <tr>
-                    <td>2023</td>
-                    <td>Baccalauréat série C — Mathématiques, Physique-Chimie</td>
-                    <td>Collège Bilingue Paul Messi, Yaoundé</td>
-                  </tr>
-                  <tr>
-                    <td>2021</td>
-                    <td>Probatoire série C</td>
-                    <td>Collège Bilingue Paul Messi, Yaoundé</td>
-                  </tr>
-                  <tr>
-                    <td>2019</td>
-                    <td>BEPC</td>
-                    <td>Collège Bilingue Paul Messi, Yaoundé</td>
-                  </tr>
-                </tbody>
-              </table>
+              <div class="table-wrapper">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Année</th>
+                      <th scope="col">Diplôme</th>
+                      <th scope="col">Établissement</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>En cours</td>
+                      <td>Licence Pro. Informatique — Génie Logiciel</td>
+                      <td>Institut Africain d'Informatique, Yaoundé</td>
+                    </tr>
+                    <tr>
+                      <td>2023–2024</td>
+                      <td>Première année — Mathématiques</td>
+                      <td>Université de Yaoundé I</td>
+                    </tr>
+                    <tr>
+                      <td>2023</td>
+                      <td>Baccalauréat série C — Mathématiques, Physique-Chimie</td>
+                      <td>Collège Bilingue Paul Messi, Yaoundé</td>
+                    </tr>
+                    <tr>
+                      <td>2021</td>
+                      <td>Probatoire série C</td>
+                      <td>Collège Bilingue Paul Messi, Yaoundé</td>
+                    </tr>
+                    <tr>
+                      <td>2019</td>
+                      <td>BEPC</td>
+                      <td>Collège Bilingue Paul Messi, Yaoundé</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </section>
 
             <section aria-labelledby="timeline-titre">
@@ -455,7 +457,7 @@
 
         <div class="contact__grid">
 
-          <form class="contact__form" action="send.php" method="post" novalidate aria-label="Formulaire de contact">
+          <form class="contact__form" action="https://formspree.io/f/xwvwwnzn" method="post" novalidate aria-label="Formulaire de contact">
             <!-- Honeypot anti-spam : pour les bots -->
             <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <div class="form__group">
